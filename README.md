@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Mohammed Sulthan P.
 
-🚀 Java Full Stack Developer (Fresher) |  
-🎓 BCA Student | Passionate about Java Fullstack Development  
+🚀  Full Stack Developer (Fresher) |  
+🎓 BCA Student | Passionate about Fullstack Development  
 
 ---
 
