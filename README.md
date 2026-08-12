@@ -7,7 +7,7 @@
 
 ## 👨‍💻 About Me
 
-I am a motivated Java Full Stack Developer currently learning and building projects using **Java, Spring Boot, and modern web technologies**.  
+I am a motivated Full Stack Developer currently learning and building projects using **Java, Spring Boot, and modern web technologies**.  
 I enjoy understanding how backend systems work and writing clean, maintainable code.  
 My goal is to grow into a skilled software engineer and contribute to real-world applications.
 
